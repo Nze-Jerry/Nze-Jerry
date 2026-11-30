@@ -1,12 +1,12 @@
 # Jerry Patrick
 
-**Data Analyst | Autonomous Vehicle Operations Specialist | Data Annotation | Digital Marketing**
+**Data Analyst | Autonomous Vehicle Remote Operator & Road Testing Specialist | Data Annotation | Digital Marketing**
 
 Based in Abu Dhabi, UAE · Open to remote data analysis and freelance opportunities
 
 ## About me
 
-I turn operational and business data into clear, actionable insights using Microsoft Excel, MySQL and Power BI. My experience in autonomous vehicle operations informs my approach to data quality, operational performance, safety awareness and analytical problem-solving.
+I turn operational and business data into clear, actionable insights using Microsoft Excel, MySQL and Power BI. Separately, I have hands-on professional experience in autonomous vehicle remote operations, highway and urban road testing, vehicle rescue support, PUDO operations and safety reporting.
 
 I am also developing practical computer vision data annotation skills using CVAT and building privacy-focused digital products through AI-assisted development.
 
@@ -18,7 +18,7 @@ I am also developing practical computer vision data annotation skills using CVAT
 | Business intelligence | Power BI, DAX, Power Query, interactive dashboards |
 | Databases | MySQL, SQL queries, aggregations, reporting views |
 | Data annotation | CVAT, bounding boxes, computer vision annotation workflows |
-| Autonomous operations | Remote operations, operational testing, incident reporting |
+| Autonomous operations | Remote cockpit monitoring, highway and urban road testing, PUDO operations, vehicle rescue support, safety reporting |
 | Digital marketing | SEO, social media management, campaign reporting, WordPress |
 
 ## Featured projects
@@ -37,7 +37,7 @@ I am also developing practical computer vision data annotation skills using CVAT
 | Project | Tools | Scope |
 | --- | --- | --- |
 | [Data Annotation Portfolio](https://github.com/Nze-Jerry/Data-Annotation-Portfolio) | CVAT format, XML, CSV | Synthetic road scenes, reference bounding boxes and annotation QA guidance (starter project) |
-| [Autonomous Vehicle Analytics](https://github.com/Nze-Jerry/Autonomous-Vehicle-Analytics) | SQL, Power BI dashboard specification | Simulated trip performance and remote-assistance KPIs (starter project) |
+| [Autonomous Vehicle Remote Operations & Road Testing](https://github.com/Nze-Jerry/Autonomous-Vehicle-Analytics) | Remote operations, road testing, PUDO, rescue support | Professional experience summary based on actual operational responsibilities |
 
 ### Product development & digital marketing
 
@@ -46,7 +46,7 @@ I am also developing practical computer vision data annotation skills using CVAT
 | [Qash Compass Showcase](https://github.com/Nze-Jerry/Qash-Compass-Showcase) | Product documentation, privacy, QA | Public product case study and proposed QA checklist |
 | [Digital Marketing Analytics](https://github.com/Nze-Jerry/Digital-Marketing-Analytics) | SQL, Excel and Power BI dashboard specification | Synthetic campaign data, marketing KPIs and reference results (starter project) |
 
-**Portfolio transparency:** The five newer showcases are AI-assisted materials. Synthetic data and reference annotations are explicitly identified; they do not represent real employer, customer or client records. Practical CVAT import, MySQL execution and dashboard implementation remain to be completed where applicable. Each repository documents its own scope and provenance.
+**Portfolio transparency:** The Data Annotation, MySQL and Digital Marketing starter projects use AI-assisted synthetic materials; they do not represent real employer, customer or client records. The Qash Compass showcase describes my product, and the autonomous vehicle operations portfolio summarises my own reported professional responsibilities without confidential employer information. Practical CVAT import, MySQL execution and dashboard implementation remain to be completed where applicable. Each repository documents its own scope and provenance.
 
 ## Product development
 
@@ -63,6 +63,6 @@ I am also developing practical computer vision data annotation skills using CVAT
 
 ## Let's connect
 
-I am open to remote data analysis, business intelligence, data annotation and freelance opportunities.
+I am open to autonomous vehicle remote operations, road testing, data analysis, business intelligence, data annotation and freelance opportunities.
 
 [Explore my GitHub repositories](https://github.com/Nze-Jerry?tab=repositories)
