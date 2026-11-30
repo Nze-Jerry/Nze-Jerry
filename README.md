@@ -23,23 +23,30 @@ I am also developing practical computer vision data annotation skills using CVAT
 
 ## Featured projects
 
-### Inventory Management & Stock Risk Analysis
+### Business intelligence & data analysis
 
-An end-to-end inventory analytics project combining MySQL, Excel and Power BI to monitor stock balances, replenishment requirements and inventory performance.
+| Project | Tools | Scope |
+| --- | --- | --- |
+| [Inventory Management & Stock Risk Analysis](https://github.com/Nze-Jerry/Inventory-management-data-analysis) | Excel, MySQL, Power BI | End-to-end inventory workflow, replenishment and stock risk reporting |
+| [USA Airport Operations & Flight Delay Analysis](https://github.com/Nze-Jerry/USA-airport-Powerbi-analysis) | Power BI, DAX, Power Query | Multi-page report exploring 36,000+ flight records and operational performance |
+| [E-commerce Sales & Profitability Dashboard](https://github.com/Nze-Jerry/E-commerce-sales-excel-dashboard) | Excel, PivotTables, slicers | Interactive sales, profitability and regional performance dashboard |
+| [MySQL Data Analysis Portfolio](https://github.com/Nze-Jerry/MySQL-Data-Analysis-Portfolio) | MySQL, SQL, CTEs, window functions | Synthetic relational data, analytical queries and reference results (starter project) |
 
-[Explore the project](https://github.com/Nze-Jerry/Inventory-management-data-analysis)
+### Autonomous vehicles & computer vision
 
-### USA Airport Operations & Flight Delay Analysis
+| Project | Tools | Scope |
+| --- | --- | --- |
+| [Data Annotation Portfolio](https://github.com/Nze-Jerry/Data-Annotation-Portfolio) | CVAT format, XML, CSV | Synthetic road scenes, reference bounding boxes and annotation QA guidance (starter project) |
+| [Autonomous Vehicle Analytics](https://github.com/Nze-Jerry/Autonomous-Vehicle-Analytics) | SQL, Power BI dashboard specification | Simulated trip performance and remote-assistance KPIs (starter project) |
 
-A multi-page Power BI dashboard exploring more than 36,000 flight records, with cancellation trends, departure and arrival delay metrics and route performance.
+### Product development & digital marketing
 
-[Explore the project](https://github.com/Nze-Jerry/USA-airport-Powerbi-analysis)
+| Project | Tools / focus | Scope |
+| --- | --- | --- |
+| [Qash Compass Showcase](https://github.com/Nze-Jerry/Qash-Compass-Showcase) | Product documentation, privacy, QA | Public product case study and proposed QA checklist |
+| [Digital Marketing Analytics](https://github.com/Nze-Jerry/Digital-Marketing-Analytics) | SQL, Excel and Power BI dashboard specification | Synthetic campaign data, marketing KPIs and reference results (starter project) |
 
-### E-commerce Sales & Profitability Dashboard
-
-An interactive Excel dashboard exploring sales, profitability, regional performance and product trends using PivotTables, charts and slicers.
-
-[Explore the project](https://github.com/Nze-Jerry/E-commerce-sales-excel-dashboard)
+**Portfolio transparency:** The five newer showcases are AI-assisted materials. Synthetic data and reference annotations are explicitly identified; they do not represent real employer, customer or client records. Practical CVAT import, MySQL execution and dashboard implementation remain to be completed where applicable. Each repository documents its own scope and provenance.
 
 ## Product development
 
