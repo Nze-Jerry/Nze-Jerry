@@ -25,6 +25,12 @@ Which products drive sales, and how much revenue becomes profit? I used Excel Pi
 
 [Workbook](https://github.com/Nze-Jerry/E-commerce-sales-excel-dashboard/blob/main/ecommerce_sales_data.xlsx) · [Source CSV](https://github.com/Nze-Jerry/E-commerce-sales-excel-dashboard/blob/main/Ecommerce_sales_original_data.csv)
 
+## Website design and digital marketing
+
+I designed and built [Vantage Data Media](https://vantagedatamedia.com/), a website where business owners can explore lead generation services by industry. I also offer Facebook, Instagram and Google Ads, social media management and email marketing through Mailchimp.
+
+[Explore my digital marketing portfolio](https://github.com/Nze-Jerry/Digital-Marketing-Portfolio)
+
 ## Professional experience and products
 
 - [Autonomous vehicle operations](https://github.com/Nze-Jerry/Autonomous-Vehicle-Analytics) covers my work in remote monitoring, road testing, rescue support and pickup and drop-off mapping.
@@ -36,7 +42,6 @@ These exercises use AI-assisted synthetic data. Each repository explains which s
 
 - [MySQL retail analysis](https://github.com/Nze-Jerry/MySQL-Data-Analysis-Portfolio) explores repeat purchases and order value using joins, CTEs and window functions.
 - [Computer vision annotation](https://github.com/Nze-Jerry/Data-Annotation-Portfolio) includes synthetic road scenes, reference boxes and a quality review guide.
-- [Digital marketing analytics](https://github.com/Nze-Jerry/Digital-Marketing-Analytics) includes campaign records, KPI calculations and a dashboard plan.
 
 ## Technical skills
 
@@ -47,7 +52,7 @@ These exercises use AI-assisted synthetic data. Each repository explains which s
 | Databases | MySQL, SQL queries, aggregations, reporting views |
 | Data annotation | CVAT, bounding boxes, computer vision annotation workflows |
 | Autonomous operations | Remote cockpit monitoring, highway and urban road testing, PUDO operations, vehicle rescue support, safety reporting |
-| Digital marketing | SEO, social media management, campaign reporting, WordPress |
+| Digital marketing | WordPress, Elementor, Meta Ads, Google Ads, Mailchimp, SEO, social media management |
 
 I am open to autonomous vehicle remote operations, road testing, data analysis, business intelligence, data annotation and freelance opportunities.
 
