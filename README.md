@@ -1,9 +1,26 @@
 # Jerry Patrick
 
-**Data Analyst · Excel, MySQL and Power BI**  
-Abu Dhabi, UAE · Open to remote roles and freelance projects
+**Data Analyst | Autonomous Vehicle Operations Specialist | Mobile App Builder | Digital Marketer**
 
-I build dashboards that help teams decide what to investigate next, from stock shortages to flight delays. I also work in autonomous vehicle remote operations and road testing.
+Based in Abu Dhabi, UAE. I use Excel, MySQL and Power BI to investigate business questions about stock, sales and transport. My work also takes me into autonomous vehicle operations, where I monitor vehicles remotely, support road tests and document safety incidents.
+
+[Autonomous vehicle experience](https://github.com/Nze-Jerry/Autonomous-Vehicle-Analytics) · [Digital marketing portfolio](https://github.com/Nze-Jerry/Digital-Marketing-Portfolio) · [Vantage Data Media](https://vantagedatamedia.com/)
+
+## Mobile apps
+
+I built two offline apps under Vantage Data Media using AI-assisted development. I design the workflows and test how they handle everyday changes.
+
+### Qash Compass
+
+A personal finance app for Android and Windows. Users can record income and expenses, track loans and savings goals, and keep financial records on their own devices.
+
+[Qash Compass website](https://qash-compass.pages.dev/) · [Product showcase](https://github.com/Nze-Jerry/Qash-Compass-Showcase)
+
+### Routiflex
+
+An Android routine planner for days when plans change. If a shift starts earlier than expected, users can set a finish time, preview a shorter routine and keep essential steps in place.
+
+[How Routiflex handles personal data](https://nze-jerry.github.io/routiflex-privacy/)
 
 ## Selected data analysis projects
 
@@ -31,11 +48,6 @@ I designed and built [Vantage Data Media](https://vantagedatamedia.com/), a webs
 
 [Explore my digital marketing portfolio](https://github.com/Nze-Jerry/Digital-Marketing-Portfolio)
 
-## Professional experience and products
-
-- [Autonomous vehicle operations](https://github.com/Nze-Jerry/Autonomous-Vehicle-Analytics) covers my work in remote monitoring, road testing, rescue support and pickup and drop-off mapping.
-- [Qash Compass](https://github.com/Nze-Jerry/Qash-Compass-Showcase) is an offline personal finance app I created under Vantage Data Media using AI-assisted development. [Visit the product website](https://qash-compass.pages.dev/)
-
 ## Practice projects
 
 These exercises use AI-assisted synthetic data. Each repository explains which steps are complete and which still need hands-on validation.
@@ -52,6 +64,7 @@ These exercises use AI-assisted synthetic data. Each repository explains which s
 | Databases | MySQL, SQL queries, aggregations, reporting views |
 | Data annotation | CVAT, bounding boxes, computer vision annotation workflows |
 | Autonomous operations | Remote cockpit monitoring, highway and urban road testing, PUDO operations, vehicle rescue support, safety reporting |
+| Mobile app development | Workflow design, AI-assisted development, Android device and emulator testing |
 | Digital marketing | WordPress, Elementor, Meta Ads, Google Ads, Mailchimp, SEO, social media management |
 
 I am open to autonomous vehicle remote operations, road testing, data analysis, business intelligence, data annotation and freelance opportunities.
