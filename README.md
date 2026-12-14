@@ -20,7 +20,7 @@ A personal finance app for Android and Windows. Users can record income and expe
 
 An Android routine planner for days when plans change. If a shift starts earlier than expected, users can set a finish time, preview a shorter routine and keep essential steps in place.
 
-[How Routiflex handles personal data](https://nze-jerry.github.io/routiflex-privacy/)
+[Routiflex website](https://routiflex.pages.dev/) · [How Routiflex handles personal data](https://nze-jerry.github.io/routiflex-privacy/)
 
 ## Selected data analysis projects
 
